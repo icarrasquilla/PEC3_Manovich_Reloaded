@@ -1,2 +1,4 @@
-# PEC3_Manovich_Reloaded
-Ensayo sobre dos casos de hibridación de medios según Lev Manovich: Wplace y Arcane. PEC3 de Cultura Digital (UOC).
+# PEC3 - Manovich Reloaded
+**Autor:** Isidro Carrasquilla García
+**Asignatura:** Cultura Digital · Grau en Multimèdia (UOC)
+**Fecha:** diciembre de 2026
