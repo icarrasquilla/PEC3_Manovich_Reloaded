@@ -34,3 +34,7 @@ Para entender de forma correcta cómo los medios actuales se han creado, hace fa
 Además, también cabe destacar la remezcla profunda. Los nuevos medios no mezclan únicamente contenidos, sino que permiten combinar técnicas, métodos de trabajo y formas de representación (Manovich, 2013, p. 56).
 
 ### Hibridación, multimedia y remediación
+
+En la multimedia los medios conviven entre ellos; cada uno funciona por separado (Manovich, 2013, p. 186): por ejemplo, en una publicación de redes sociales, la foto, el texto del pie y los comentarios están agrupados, aunque cada uno va por separado. No obstante, en el caso de la hibridación, se da una combinación entre medios que desemboca en algo nuevo (p. 184): siguiendo el caso anterior, podrían ser un ejemplo los filtros de la cámara para la cara, donde el vídeo, los gráficos 3D y la animación se funden en una sola imagen.
+
+Sea como sea, hace falta considerar el término de remediación según Bolter y Grusin para poder comprender la hibridación. La remediación es la representación de medios anteriores en nuevos (Bolter y Grusin, 2000, citado en Manovich, 2013, p. 66), mientras que la hibridación va más allá: no imita medios antiguos, sino que los mezcla y crea nuevos medios que antes no existían.
