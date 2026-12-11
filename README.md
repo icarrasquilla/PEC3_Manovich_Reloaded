@@ -59,6 +59,28 @@ Además, se trata de un caso de remezcla profunda: no solo combina contenidos, s
 
 Como artista de píxeles, opino que Wplace se ha convertido en un entorno de referencia para este estilo artístico. Además, potencia las características que hacen a este arte único: el perfeccionismo y el lugar donde va a ir cada píxel importan más por el límite de tiempo, y se tiene que ser más cuidadoso. Asimismo, la autoría es algo que me parece interesante; alguien puede ser dueño de un píxel y donde lo ha colocado, pero nunca de una obra conjunta. Ese hecho crea un sentimiento comunitario que es muy positivo y colaborativo, aunque también cabe destacar que esa competitividad puede llevar a peleas y adicciones con el fin de conservar territorios. En definitiva, Wplace demuestra que un estilo nacido de las limitaciones del hardware, como el pixel art, puede encontrar nuevas formas de expresión al mezclarse con otros medios gracias al software.
 
+## Re-descubriendo la hibridación. Caso 2: Arcane
+
+### Arcane: qué es y cómo funciona
+
+Arcane es una serie de Riot Games y Fortiche que fue estrenada en Netflix en noviembre de 2021; la primera serie de streaming en ganar un Emmy en la categoría de animación, además de nueve premios Annie (Cartoon Brew, 2022). Los personajes de la serie se confeccionan y animan en 3D a través de la técnica de rigging para después agregarles, en 2D, textura y efectos como humo o fuego (Animation Magazine, 2022). Cuando el 3D ya está animado, los efectos se dibujan a mano encima del render terminado. Además, los fondos están pintados en 2D: la composición une ambas dimensiones (Animation Magazine, 2022). Por ejemplo, la segunda temporada de Arcane incluye una escena dibujada con carboncillo real y combinada con los personajes en 3D (McKenzie, 2024).
+
+### Arcane: medios que incorpora
+
+Los medios que incorpora esta serie son la animación 3D y todos los apartados que conlleva: modelado, rigging, texturización, entre otros. Además, se incluye la animación 2D tradicional, la pintura y composición digital o incluso técnicas físicas como el carboncillo o la acuarela. Cada medio cumple una función: el 3D aporta el movimiento y la cámara, la pintura da el aspecto de cuadro a texturas y fondos, la animación 2D se encarga de los efectos y la composición digital une todas las capas en un mismo fotograma. Para esta última se usaron programas como Nuke y After Effects (Winter, 2024).
+
+### Arcane: tipo de hibridación según Manovich
+
+Según Manovich, este tipo de hibridación sería una remezcla profunda que une técnicas que antes eran incompatibles: el 3D calcula la luz y la pintura la crea de forma manual (Manovich, 2013, p. 275). Recuerda al ejemplo de los gráficos en movimiento que mezclan las dimensiones del 2D y el 3D, la pintura y el dibujo (p. 180), pero aplicado a una serie entera, donde el software se convierte en una placa de Petri para originar una estética nueva, una nueva especie (p. 297). No es multimedia, sino que son medios antes independientes que se funden en un mismo fotograma a través de la hibridación (pp. 186-187). Crea una representación nueva, pero no una interacción nueva, a diferencia del ejemplo anterior de Wplace (pp. 216-218).
+
+El capítulo 5 del libro ayuda a entenderlo aún mejor: Manovich explica que After Effects reunió en un solo programa técnicas de la cinematografía, la animación y el diseño gráfico (p. 274), y precisamente Fortiche utilizó este software para integrar los efectos dibujados a mano (Winter, 2024). Además, señala que este nuevo lenguaje visual híbrido "también suele estar presente en las secuencias y películas narrativas y figurativas" (p. 285), como ocurre en Arcane. Desde el punto de vista del software, el modelo 3D es la estructura de datos, mientras que el rigging y la interpolación entre fotogramas clave son los algoritmos (p. 230); la novedad es que esa estructura incorpora texturas pintadas a mano (Winter, 2024). A diferencia de otras obras como Spider-Verse, Arcane utiliza la pintura como foco principal en vez de otros estilos como el cómic: la pintura se mueve, con un trazo imperfecto que está hecho a propósito. Por todo ello, Arcane no es una simple evolución de la animación 3D, sino un nuevo lenguaje visual.
+
+### Arcane: valoración personal
+
+Personalmente creo que Arcane genera una nueva concepción dimensional interesante: lo metódico y técnico que puede llegar a ser el 3D se combina con la libertad artística y manualidad del estilo de las dos dimensiones. Desde mi formación en animación 3D, me parece especialmente valioso que la serie recupere la mano del artista en un medio que suele ser más calculado. Considero que es un referente porque a raíz de su estreno se están comenzando a ver más obras e ilustraciones que adoptan su mismo estilo y metodología, como artistas 3D que reinterpretan personajes de otras sagas al "estilo Arcane" (Levine, 2026). Además, coincido con Alexis Wanneroy, de Fortiche, en que las texturas rayadas y los detalles pintados a mano hacen que la serie no envejezca, a diferencia de algunos estilos 3D (Sarto, 2025).
+
+
+
 
 ## Licencia
 
